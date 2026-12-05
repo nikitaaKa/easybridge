@@ -6,6 +6,7 @@
 
 ## Установка
 Скачать программу можно по [ссылке](https://github.com/nikitaaKa/easybridge/archive/refs/heads/main.zip)
+
 Для программы нужен python, если он есть напишите в консоли в папке с программой эту команду: ```pip install -r requirements.txt```
 
 После этого программу можно запустить командой ```python main.py``` или ```py main.py```
